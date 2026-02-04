@@ -1,0 +1,394 @@
+/* ============================================
+   STANDS PAGE SPECIFIC STYLES
+   ============================================ */
+
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    background: #ffffff;
+    color: #333;
+  }
+  
+  /* PAGE CONTAINER */
+  .container {
+    display: flex;
+    min-height: 100vh;
+  }
+  
+  /* ============================================
+     SIDEBAR
+     ============================================ */
+  .sidebar {
+    width: 240px;
+    background: #f5f1e6;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+  
+  .logo-container {
+    margin-bottom: 50px;
+  }
+  
+  .logo {
+    width: 140px;
+    height: 140px;
+    border: 3px solid #0c6b3c;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  .logo-text-izy {
+    font-size: 48px;
+    font-weight: bold;
+    color: #0c6b3c;
+    line-height: 1;
+    letter-spacing: 2px;
+  }
+  
+  .logo-text-stand {
+    font-size: 18px;
+    font-weight: bold;
+    color: #0c6b3c;
+    letter-spacing: 3px;
+    margin-top: -5px;
+  }
+  
+  /* MENU */
+  .menu ul {
+    list-style: none;
+  }
+  
+  .menu li {
+    color: #0c6b3c;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 22px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .menu li:hover {
+    color: #095530;
+  }
+  
+  .menu li.active {
+    text-decoration: underline;
+    font-weight: 700;
+  }
+  
+  .menu a {
+    color: #0c6b3c;
+    text-decoration: none;
+  }
+  
+  .menu a:hover {
+    color: #095530;
+  }
+  
+  .bullet {
+    margin-right: 8px;
+  }
+  
+  /* BRAND FOOTER */
+  .brand-footer {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    font-size: 12px;
+    color: #0c6b3c;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .brand-logo {
+    height: 20px;
+  }
+  
+  /* ============================================
+     MAIN CONTENT
+     ============================================ */
+  .main-content {
+    flex: 1;
+    padding: 40px 60px;
+    background: #ffffff;
+  }
+  
+  /* PAGE HEADER */
+  h1 {
+    color: #1c6b3c;
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  hr {
+    border: none;
+    height: 2px;
+    background: #1c6b3c;
+    width: 100%;
+  }
+  
+  /* ============================================
+     STANDS GRID
+     ============================================ */
+  .stands-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 80px;
+    margin-top: 40px;
+  }
+  
+  .stand-card {
+    text-align: center;
+  }
+  
+  /* STAND TYPE TITLE */
+  .stand-type {
+    color: #bfa075;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+  }
+  
+  .stand-type.outdoor {
+    color: #b67b4a;
+  }
+  
+  /* IMAGE WRAPPER */
+  .image-wrapper {
+    width: 280px;
+    height: 280px;
+    margin: 0 auto 15px;
+    border: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+  }
+  
+  .image-wrapper img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+  
+  /* BOTTOM BLOCK */
+  .bottom-block {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+  
+  /* THUMBNAILS */
+  .thumbs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .thumbs img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    cursor: pointer;
+    opacity: 0.6;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+    background: #fff;
+  }
+  
+  .thumbs img:hover {
+    opacity: 1;
+    border-color: #0c6b3c;
+  }
+  
+  /* PRICE & TECH INFO */
+  .block-price {
+    margin-top: 15px;
+  }
+  
+  .price {
+    margin-top: 10px;
+    font-style: italic;
+    color: #bfa075;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: left;
+  }
+  
+  .tech {
+    margin-top: 10px;
+    font-style: italic;
+    color: #bfa075;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: left;
+  }
+  
+  .caracteristiques {
+    margin-top: 10px;
+    color: #bfa075;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: left;
+  }
+  
+  /* ============================================
+     MOBILE HEADER (HIDDEN BY DEFAULT)
+     ============================================ */
+  .mobile-header,
+  .mobile-menu {
+    display: none;
+  }
+  
+  .burger {
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .burger span {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background: #1c6b3c;
+    margin: 5px 0;
+  }
+  
+  /* ============================================
+     RESPONSIVE DESIGN
+     ============================================ */
+  @media (max-width: 1024px) {
+    .stands-grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+  
+    .image-wrapper {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+    }
+  
+    .bottom-block {
+      max-width: 100%;
+    }
+  
+    .thumbs {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  
+    .thumbs img {
+      width: 50px;
+      height: 50px;
+    }
+  
+    .price,
+    .tech,
+    .caracteristiques {
+      font-size: 13px;
+    }
+  
+    .stand-type {
+      font-size: 16px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .sidebar {
+      display: none;
+    }
+  
+    .main-content {
+      margin: 0;
+      padding: 20px;
+      height: auto;
+    }
+  
+    .mobile-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 20px;
+      background: #fbf6df;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+  
+    .mobile-header img {
+      height: 45px;
+      border: 2px solid #1c6b3c;
+      border-radius: 20px;
+    }
+  
+    .mobile-menu {
+      display: flex;
+      position: fixed;
+      inset: 0;
+      background: #fbf6df;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      z-index: 999;
+    }
+  
+    .mobile-menu.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+  
+    .mobile-menu a {
+      font-size: 22px;
+      font-weight: bold;
+      text-decoration: none;
+      color: #1c6b3c;
+    }
+  
+    .stands-grid {
+      gap: 40px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .logo {
+      width: 100px;
+      height: 100px;
+    }
+  
+    .logo-text-izy {
+      font-size: 36px;
+    }
+  
+    .logo-text-stand {
+      font-size: 14px;
+    }
+  
+    .image-wrapper {
+      width: 100%;
+      max-width: 250px;
+    }
+  
+    .thumbs img {
+      width: 45px;
+      height: 45px;
+    }
+  }
+  
